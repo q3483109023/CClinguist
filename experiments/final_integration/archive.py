@@ -66,7 +66,12 @@ def export(a, k):
                         include=p.suffix!=".pt" and not (
                             p.parent.name=="train" and p.name.startswith("epoch-") and p.suffix==".csv")
                         record(p,include)
-    for name in ("validation_fixed_path","policy_validation","analysis"):
+    for alpha in (0., .1, .25, .5, .75, 1.):
+        val = root/"policy_validation"/f"alpha-{alpha:g}"
+        vm = read(val/"COMPLETE.json")
+        assert sha(val/"train/epoch-5.pt")==vm["checkpoint_sha256"]
+        assert sha(val/"thresholds.csv")==vm["thresholds_sha256"]
+    for name in ("validation_fixed_path","policy_validation","analysis","logs"):
         if name=="analysis" and a.stage!="formal":
             continue
         folder=root/name
