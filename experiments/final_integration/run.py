@@ -92,7 +92,8 @@ def fingerprints(a):
             "train_stat_signature": stat_signature(a.train_data),
             "test_stat_signature": stat_signature(a.test_data),
             "sources": {name: sha(a.base / name) for name in names},
-            "runner_sha256": sha(__file__)}
+            "runner_sha256": sha(__file__),
+            "kernel_sha256": {name: sha(HERE / name) for name in ("dtw_cband.py", "dtw_original.py")}}
 
 
 def kernel_check():
@@ -164,7 +165,14 @@ def prepare(a):
         assert np.array_equal(x[:, :3], y[:, :3])
         assert np.all(y[:, 3] >= x[:, 3] - 1e-8)
     hist = a.archive / "results" / ("shared" if a.classes == 12 else "dtw")
-    match = {f: (hist / f).exists() and sha(hist / f) == sha(a.root / "dtw-full" / f)
+    if a.classes == 15:
+        # Only checksum records, not the matrix files, were committed for 15CCs.
+        with (hist / "checksums.csv").open(newline="") as f:
+            historical_hashes = {row["file"]: row["sha256"] for row in csv.DictReader(f)}
+    else:
+        historical_hashes = {f: sha(hist / f) for f in ("train_dtw.txt", "test_dtw.txt")
+                             if (hist / f).exists()}
+    match = {f: historical_hashes.get(f) == sha(a.root / "dtw-full" / f)
              for f in ("train_dtw.txt", "test_dtw.txt")}
     files = {str(p.relative_to(a.root)): sha(p) for mode in ("full", "cband")
              for p in (a.root / f"dtw-{mode}").iterdir() if p.is_file()}
@@ -218,9 +226,12 @@ def cache(a):
         if a.classes == 15 and (common.cache_dir / name).exists():
             try:
                 old = importlib.import_module("mef_observation_cache")
+                archived = read(a.archive / "results/cache/build_summary.json")
+                expected_sha = next(row["sha256"] for row in archived if row["file"] == name)
+                assert sha(common.cache_dir / name) == expected_sha, "Legacy cache SHA mismatch"
                 probs, labels = old.read_cache(common, envs, dev, train, index)
                 origin = "legacy_verified"
-            except (AssertionError, RuntimeError, OSError, ValueError) as exc:
+            except (AssertionError, RuntimeError, OSError, ValueError, KeyError, StopIteration) as exc:
                 print("[CACHE] legacy miss:", exc, flush=True)
                 probs, labels = e.load_observations_uncached(common, dtw, envs, dev, train, index)
         else:
@@ -374,6 +385,13 @@ def run_all(a, smoke=False):
         assert sha(a.root / name) == h
     for name, h in cache_meta["files"].items():
         assert sha(a.root / "cache" / name) == h
+    if not smoke:
+        for dtw in ("full", "cband"):
+            for mode in MODES:
+                p = a.root / "smoke" / dtw / mode / "seed-3402/COMPLETE.json"
+                check = read(p)
+                assert check["smoke"] and check["prepared_sha256"] == sha(a.root / "PREPARED.json")
+                assert check["cache_sha256"] == sha(a.root / "cache/COMPLETE.json")
     # Smoke uses all four decision modes across both DTW types, one batch/epoch,
     # one test index; never included in the formal analysis.
     modes = MODES if smoke else a.modes
