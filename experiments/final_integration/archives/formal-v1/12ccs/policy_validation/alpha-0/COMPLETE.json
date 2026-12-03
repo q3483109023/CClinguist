@@ -1,0 +1,6 @@
+{
+  "matrix_sha256": "ee041c6ae89c8d3b6ef8111a9e8b1a082494064c551d7f143b0957ccad839531",
+  "training_cache_sha256": "37fa90030821f1e8cfc4f1d009b17cff2920bc905f63fbcfc680d130f62db200",
+  "checkpoint_sha256": "61425f56ccf9f8b7710f78221febb9ea1ea0e4007d4324cb378b38359c9216d5",
+  "thresholds_sha256": "34f35a767e7b4c9587d144dabfbad9b98e63ca81f3ecfab48151b6987aaed971"
+}

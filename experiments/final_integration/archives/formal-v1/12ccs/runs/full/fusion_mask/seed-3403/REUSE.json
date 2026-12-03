@@ -1,0 +1,7 @@
+{
+  "source": "/home/zhuangyr/dl-workspace/experiment-results/CClinguist/mef/multiseed/seed-3403/fusion_mask/epoch-5.pt",
+  "sha256": "5f4cf710a70a5c548a03c91a7fdaac49b942865f49d902060a25e7c4ed87fb05",
+  "archive": "/home/zhuangyr/dl-workspace/projects/CClinguist-final-integration/profile_generator_12ccs/experiments/mef/results/multiseed/seed-3403/test/fusion_mask",
+  "exact_prediction_match": true,
+  "limitation": "Historical raw training data content hashes not recorded."
+}

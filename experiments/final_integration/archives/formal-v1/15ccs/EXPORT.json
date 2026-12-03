@@ -1,0 +1,9 @@
+{
+  "stage": "formal",
+  "classes": 15,
+  "experiment_commit": "9759fb0a5033f1836cb050d8b7785e7211e42e96",
+  "export_commit": "3c97951214037ef0187bbf64af60f41abb6ec1c2",
+  "files_included": 657,
+  "files_server_only": 279,
+  "manifest_sha256": "07a88d3b794f5fd0f1d679a7cbf9e324e605c47db6d86b65bf67124639a5eb10"
+}

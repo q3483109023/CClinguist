@@ -1,0 +1,28 @@
+{
+  "per_index": [
+    {
+      "n": 384,
+      "accuracy": 0.65625,
+      "macro_f1": 0.6358144732305863,
+      "mean_steps": 1.2083333333333333,
+      "multi_n": 77,
+      "multi_accuracy": 0.7532467532467533,
+      "wrong_elimination_rate": 0.0,
+      "first_accuracy": 0.5546875,
+      "voting_accuracy": 0.6666666666666666,
+      "index": 0
+    }
+  ],
+  "aggregate": {
+    "n": 384,
+    "accuracy": 0.65625,
+    "macro_f1": 0.6358144732305863,
+    "mean_steps": 1.2083333333333333,
+    "multi_n": 77,
+    "multi_accuracy": 0.7532467532467533,
+    "wrong_elimination_rate": 0.0,
+    "first_accuracy": 0.5546875,
+    "voting_accuracy": 0.6666666666666666,
+    "e1_voting_accuracy": 0.6666666666666666
+  }
+}

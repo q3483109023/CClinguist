@@ -1,0 +1,38 @@
+{
+  "fingerprints": {
+    "classifier_sha256": "0355c5391a3cb877020213127ddd5533e2cfcc0b56aef57d4fa3568a6cba8d02",
+    "train_path": "/home/zhuangyr/dl-workspace/projects/CClinguist/profile_generator_12ccs/data_12ccs/simulation_hk2jp_1201to1203",
+    "test_path": "/home/zhuangyr/dl-workspace/projects/CClinguist/profile_generator_12ccs/data_12ccs/simulation_pk2hk_12_20",
+    "train_stat_signature": "01497f486c11da35ad805bc2cd2d193698d45180f9dbcf40aba547ba513f6fb0",
+    "test_stat_signature": "b13953b5d89533cc857ae5f3ad2d3735207b37e6d71b7a637f65bc44a5ac0e97",
+    "sources": {
+      "mef_experiment.py": "4c1b40e9fa73fbdb27462c5051e597d6177aa04960e6ae55e3fa3a9f2cdfafb6",
+      "prepare_mef_dtw.py": "4595de1534d2d3a6b778ef31a98bd12e4e9b5b8a6a57093d062a737e0aab40c2",
+      "dtw_cal.py": "2352e74009765fbee0d2e730b3aaa1b7d3a64b9c11e16acfa0b5e7f3034570c7",
+      "RL.py": "e1756ebd9c9ce7b0c5230333cce9721e30bd8f564f28ed621cf14b0567b3348b",
+      "model_classify_unknown.py": "6fed95121bd1ccdb9f954767d71a651bee5d4ffa4f7361cba1ace14755164e86",
+      "problem.py": "53cfdaa2d04075cc06e61c97f8759dab7b63e34db3a6911051f2fd61ffc653b2"
+    },
+    "runner_sha256": "c210bb152dc679090bcb382b0f3d5cdc117139f0bf018a6daa0ae1148157e090",
+    "kernel_sha256": {
+      "dtw_cband.py": "7b99b10de0e5fbd03156c919bdc3d60dc21bc1239e503591fc63bb0a238275d7",
+      "dtw_original.py": "bc537300b3b8858771c19da8f5ce428d6d06e2f62e995179ee240ccc478766ab"
+    }
+  },
+  "files": {
+    "dtw-full/train_dtw.txt": "bd598955586a4de8e6ec25dee050bcd60dc6d50cec47dd929c0c7f34e975e782",
+    "dtw-full/test_dtw.txt": "deec8fb07dba2dd1dab0db0083f49fd73d805027fa31f0aedb45f8bc9323446f",
+    "dtw-full/manifest.json": "1bb68eaa805f1c756679b13bc4faba3175dc2565f8a3eaf6bd8d00e5c1e5bd68",
+    "dtw-cband/train_dtw.txt": "eb38c87f2416ec0481ca2ed3a0df0c02abfa40129fc5931ee57d39a5068d2bb0",
+    "dtw-cband/test_dtw.txt": "46bfa5fbfaf40e1d6e5169ddaa075e828fe7a63f5c5e384b1172fec135baa0e4",
+    "dtw-cband/manifest.json": "8b3173df2597a5e2bd680993534d134e68b82085523959220e37822fc1442fb3",
+    "dtw_timings.json": "aa851edc6190835100ccb00aadd5c95a80062a2c10cfe4f323ae5449cec7aa41",
+    "dataset_manifest.json": "da41ad878b5f916f71992d2cd2fa706c0328d8384b72554aaf5dcfdb2ef3fc0b"
+  },
+  "historical_matrix_match": {
+    "train_dtw.txt": true,
+    "test_dtw.txt": true
+  },
+  "repeats": 3,
+  "commit": "9759fb0a5033f1836cb050d8b7785e7211e42e96"
+}

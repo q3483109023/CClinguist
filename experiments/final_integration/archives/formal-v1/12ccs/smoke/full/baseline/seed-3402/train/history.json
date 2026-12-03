@@ -1,0 +1,19 @@
+[
+  {
+    "n": 36,
+    "accuracy": 0.9722222222222222,
+    "macro_f1": 0.8907407407407407,
+    "mean_steps": 1.4166666666666667,
+    "multi_n": 12,
+    "multi_accuracy": 0.9166666666666666,
+    "wrong_elimination_rate": 0.0,
+    "first_accuracy": 0.8888888888888888,
+    "voting_accuracy": 1.0,
+    "epoch": 1,
+    "elapsed_s": 0.6378308618441224,
+    "actor_loss": -0.03731178492307663,
+    "critic_loss": 28.62195587158203,
+    "actor_grad_max": 0.06985790282487869,
+    "critic_grad_max": 0.8431553840637207
+  }
+]

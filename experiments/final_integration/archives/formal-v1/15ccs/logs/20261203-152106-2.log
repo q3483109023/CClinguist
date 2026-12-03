@@ -1,0 +1,25 @@
+============================================================================================
+============================================================================================
+[CACHE] HIT train.pt shape=(16, 105, 15) elapsed=0.090s
+[CACHE] train.pt legacy_verified (16, 105, 15)
+[CACHE] HIT test-0.pt shape=(16, 15, 15) elapsed=0.067s
+[CACHE] test-0.pt legacy_verified (16, 15, 15)
+[CACHE] HIT test-1.pt shape=(16, 15, 15) elapsed=0.005s
+[CACHE] test-1.pt legacy_verified (16, 15, 15)
+[CACHE] HIT test-2.pt shape=(16, 15, 15) elapsed=0.005s
+[CACHE] test-2.pt legacy_verified (16, 15, 15)
+[CACHE] HIT test-3.pt shape=(16, 15, 15) elapsed=0.005s
+[CACHE] test-3.pt legacy_verified (16, 15, 15)
+[CACHE] HIT test-4.pt shape=(16, 15, 15) elapsed=0.005s
+[CACHE] test-4.pt legacy_verified (16, 15, 15)
+[CACHE] HIT test-5.pt shape=(16, 15, 15) elapsed=0.005s
+[CACHE] test-5.pt legacy_verified (16, 15, 15)
+[CACHE] HIT test-6.pt shape=(16, 15, 15) elapsed=0.005s
+[CACHE] test-6.pt legacy_verified (16, 15, 15)
+[CACHE] HIT test-7.pt shape=(16, 15, 15) elapsed=0.005s
+[CACHE] test-7.pt legacy_verified (16, 15, 15)
+[CACHE] HIT test-8.pt shape=(16, 15, 15) elapsed=0.005s
+[CACHE] test-8.pt legacy_verified (16, 15, 15)
+[CACHE] HIT test-9.pt shape=(16, 15, 15) elapsed=0.005s
+[CACHE] test-9.pt legacy_verified (16, 15, 15)
+[CACHE] ALL PASS

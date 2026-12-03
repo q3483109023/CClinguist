@@ -1,0 +1,7 @@
+{
+  "source": "/home/zhuangyr/dl-workspace/experiment-results/CClinguist/mef-15ccs/full/seed-3404/no_mask/epoch-5.pt",
+  "sha256": "967beae12b25ed3614ea9e09dea8a7ff5f6b28dd2ac58376262241cbe7228544",
+  "archive": "/home/zhuangyr/dl-workspace/projects/CClinguist-final-integration/profile_generator_15ccs/experiments/mef/results/seed-3404/test/no_mask",
+  "exact_prediction_match": true,
+  "limitation": "Historical raw training data content hashes not recorded."
+}

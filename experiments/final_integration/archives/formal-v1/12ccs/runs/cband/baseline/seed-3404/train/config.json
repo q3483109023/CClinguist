@@ -1,0 +1,31 @@
+{
+  "phase": "train",
+  "mode": "baseline",
+  "train_data": "/home/zhuangyr/dl-workspace/projects/CClinguist/profile_generator_12ccs/data_12ccs/simulation_hk2jp_1201to1203",
+  "test_data": "/home/zhuangyr/dl-workspace/projects/CClinguist/profile_generator_12ccs/data_12ccs/simulation_pk2hk_12_20",
+  "classifier": "/home/zhuangyr/dl-workspace/projects/CClinguist/profile_generator_12ccs/models/best_model_accuracy.pth.tar",
+  "shared": "/home/zhuangyr/dl-workspace/experiment-results/CClinguist/final-integration/12ccs/dtw-cband",
+  "out": "/home/zhuangyr/dl-workspace/experiment-results/CClinguist/final-integration/12ccs/runs/cband/baseline/seed-3404/train",
+  "checkpoint": null,
+  "seed": 3404,
+  "epochs": 5,
+  "batch_size": 36,
+  "k_epochs": 10,
+  "max_steps": 7,
+  "max_batches": 0,
+  "decay": 0.5,
+  "threshold": 0.7,
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "classifier_sha256": "0355c5391a3cb877020213127ddd5533e2cfcc0b56aef57d4fa3568a6cba8d02",
+  "dtw_sha256": "eb38c87f2416ec0481ca2ed3a0df0c02abfa40129fc5931ee57d39a5068d2bb0"
+}

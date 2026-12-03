@@ -1,0 +1,50 @@
+{
+  "fingerprints": {
+    "classifier_sha256": "d3418bb11319ef53a22a6a55ad52365e47f7072be9417cb6af3992288e414cfc",
+    "train_path": "/home/zhuangyr/dl-workspace/datasets/CClinguist/15ccs/data_15ccs/simulation_pk2hk_15CCs",
+    "test_path": "/home/zhuangyr/dl-workspace/datasets/CClinguist/15ccs/data_15ccs/simulation_15CCs",
+    "train_stat_signature": "6c9e96eed7d7bb25ab456bb908bcf35906047b3c5d04a7ddf7fcd1ee4a4da8fd",
+    "test_stat_signature": "bcdfee5a0c89394be137d49de33a885bb5c45e3d6f7a6ff0c59842d8ed58e7f7",
+    "sources": {
+      "mef_experiment.py": "0d73a02ffd06b8097b38339f09ae1b85c6ef0c749dd839735d7c8d9de54e4bc1",
+      "prepare_mef_dtw.py": "fde04244fff62aca849f7a8f335f3e3b3defb184603331f58f378e7c6c94ebf9",
+      "dtw_cal.py": "c36b7b08b482033b7dfa361216f2dcf85629a1259c03da61da9b2e959ca71b64",
+      "RL.py": "8b6ae547dff08e063985fccb3d9ccad7a32b79a9dcf0d4abbc9461f6a0ccf14e",
+      "model_classify_unknown.py": "25484e5994331e97c822a33fedc6370d727b6fa08a8d557d0f24859014a90239",
+      "problem_newcca.py": "e67016c62ef0e313df9d6e7039a20bcce074f7e6bd195eed7a66cd16a113ec68"
+    },
+    "runner_sha256": "c210bb152dc679090bcb382b0f3d5cdc117139f0bf018a6daa0ae1148157e090",
+    "kernel_sha256": {
+      "dtw_cband.py": "7b99b10de0e5fbd03156c919bdc3d60dc21bc1239e503591fc63bb0a238275d7",
+      "dtw_original.py": "bc537300b3b8858771c19da8f5ce428d6d06e2f62e995179ee240ccc478766ab"
+    }
+  },
+  "files": {
+    "train.pt": "d740e6a7adba970aef9b10b36bcd695f4764310cdae8fe3181d4b3da2a4c1915",
+    "test-0.pt": "a239410d9696f619c7071d0797f0cb4c2ad21ec48edc58a9b43b25ee5fb13139",
+    "test-1.pt": "4c5b052d89c4cd69af15e065767384a4e59ce767fe62b9ba156e755e4c49a51e",
+    "test-2.pt": "a76c6d693a0fd1596b50ae5f0e227978995039f6941392a5f92fd44efa0de313",
+    "test-3.pt": "105524746a9e795343cc4dcddbce304f23bc145af41e6dcc55769386f3e2704c",
+    "test-4.pt": "b42f1395bac3c08a14be7372f3769e9114c0f6604d59d48be3e1c241c3d7b4d1",
+    "test-5.pt": "8c11bf643884fe63e9b6bd0a18f6c41013d45aabc84d2cf992b1a38471875e93",
+    "test-6.pt": "1d1e331e14c35d53825728fd4b464b34c3cd69b30befbdfe9cad5c2b6fdcad10",
+    "test-7.pt": "9c1a19e588768f2edbe49f84f6f0941ede30ec09630df6aee6f61cdb6c81510d",
+    "test-8.pt": "3525403ed43e280bc94430199ff3f2cf5b45f59138677269269b15fb96f7983a",
+    "test-9.pt": "eba19cf4d3f9f9d3d3677f520770b34b8bfc2b5b6a17b04ae32caf93534f0843"
+  },
+  "origins": {
+    "train.pt": "legacy_verified",
+    "test-0.pt": "legacy_verified",
+    "test-1.pt": "legacy_verified",
+    "test-2.pt": "legacy_verified",
+    "test-3.pt": "legacy_verified",
+    "test-4.pt": "legacy_verified",
+    "test-5.pt": "legacy_verified",
+    "test-6.pt": "legacy_verified",
+    "test-7.pt": "legacy_verified",
+    "test-8.pt": "legacy_verified",
+    "test-9.pt": "legacy_verified"
+  },
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1"
+}

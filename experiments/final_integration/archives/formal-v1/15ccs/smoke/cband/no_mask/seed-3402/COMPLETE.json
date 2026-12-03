@@ -1,0 +1,24 @@
+{
+  "dtw": "cband",
+  "mode": "no_mask",
+  "seed": 3402,
+  "smoke": true,
+  "reuse": false,
+  "n": 240,
+  "commit": "9759fb0a5033f1836cb050d8b7785e7211e42e96",
+  "prepared_sha256": "f809cc6d3db0e280c48c25ac8d98fe03b4c9a03105981b3613445e7fe1056871",
+  "cache_sha256": "a8e02ec85072bbfe8d583848f3a14177a810ef8a7688a24f0a1d71c32a60a3f3",
+  "files": {
+    "test/runtime.json": "cb378a0dd49d18c96b144157eaac7b8c108545056b3d3432d779ab615498a829",
+    "test/test_metrics.json": "fbba9b136306696b5455a3dc01302886fe88532f9e0bbad09755e3ea7f500aa4",
+    "test/console.log": "5992308d269b7a30cdc670bc90a306aa202b7ba988cf096502ab4f176411ce29",
+    "test/config.json": "df704073822f304fc337a4ef9c0b18562f2faf6cd813db7d8d2f6e3d657c80b1",
+    "test/test-0.csv": "a8079ff6a3273c5229da812cbe887011c73c925c1c406547a29609d44c809195",
+    "train/runtime.json": "cb378a0dd49d18c96b144157eaac7b8c108545056b3d3432d779ab615498a829",
+    "train/console.log": "1f6977fad053ad7956d060eb02a8d199970fa7410b5899c8fc04004302cf9ef9",
+    "train/config.json": "06c350544ea536fe8ab2bee0a6b4e972b3c0cc8873cf53b7af3684ec4f51b917",
+    "train/history.json": "50796a956d60d4d9c62881d4210aa60ec4288ff055f0c2e26b7babf90eb38a23",
+    "train/epoch-1.csv": "a569548d776fa153f879b8dd1ad50bceef1eb6077fe58a0bfd4bbe0e2ddee9aa",
+    "train/epoch-1.pt": "2a618560b59f7aa2401098ae7aefdd5a0962502b46bb7ab4c35d15f6607813f5"
+  }
+}

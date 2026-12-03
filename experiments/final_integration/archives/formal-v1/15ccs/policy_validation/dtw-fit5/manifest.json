@@ -1,0 +1,77 @@
+{
+  "train_envs": [
+    "rtt_360ms_bdw_400Kbps",
+    "rtt_200ms_bdw_400Kbps",
+    "rtt_160ms_bdw_400Kbps",
+    "rtt_320ms_bdw_400Kbps",
+    "rtt_320ms_bdw_600Kbps",
+    "rtt_120ms_bdw_400Kbps",
+    "rtt_280ms_bdw_600Kbps",
+    "rtt_240ms_bdw_600Kbps",
+    "rtt_120ms_bdw_600Kbps",
+    "rtt_400ms_bdw_400Kbps",
+    "rtt_400ms_bdw_600Kbps",
+    "rtt_360ms_bdw_600Kbps",
+    "rtt_240ms_bdw_400Kbps",
+    "rtt_280ms_bdw_400Kbps",
+    "rtt_160ms_bdw_600Kbps",
+    "rtt_200ms_bdw_600Kbps"
+  ],
+  "test_envs": [
+    "rtt_360ms_bdw_400Kbps",
+    "rtt_200ms_bdw_400Kbps",
+    "rtt_160ms_bdw_400Kbps",
+    "rtt_320ms_bdw_400Kbps",
+    "rtt_320ms_bdw_600Kbps",
+    "rtt_120ms_bdw_400Kbps",
+    "rtt_280ms_bdw_600Kbps",
+    "rtt_240ms_bdw_600Kbps",
+    "rtt_120ms_bdw_600Kbps",
+    "rtt_400ms_bdw_400Kbps",
+    "rtt_400ms_bdw_600Kbps",
+    "rtt_360ms_bdw_600Kbps",
+    "rtt_240ms_bdw_400Kbps",
+    "rtt_280ms_bdw_400Kbps",
+    "rtt_160ms_bdw_600Kbps",
+    "rtt_200ms_bdw_600Kbps"
+  ],
+  "train_path": "/home/zhuangyr/dl-workspace/datasets/CClinguist/15ccs/data_15ccs/simulation_pk2hk_15CCs",
+  "test_path": "/home/zhuangyr/dl-workspace/datasets/CClinguist/15ccs/data_15ccs/simulation_pk2hk_15CCs",
+  "class_names_by_id": [
+    "htcp",
+    "bbr",
+    "vegas",
+    "westwood",
+    "scalable",
+    "highspeed",
+    "veno",
+    "reno",
+    "yeah",
+    "illinois",
+    "bic",
+    "cubic",
+    "pccLatency",
+    "astraea",
+    "pccLoss"
+  ],
+  "samples_per_class": 5,
+  "aggregation": "mean of five duration-rank-matched FIT traces only",
+  "test_traces_used": false,
+  "fit_ranks": [
+    0,
+    2,
+    3,
+    4,
+    6
+  ],
+  "validation_ranks": [
+    1,
+    5
+  ],
+  "training_cache_sha256": "d740e6a7adba970aef9b10b36bcd695f4764310cdae8fe3181d4b3da2a4c1915",
+  "train_stat_signature": "6c9e96eed7d7bb25ab456bb908bcf35906047b3c5d04a7ddf7fcd1ee4a4da8fd",
+  "files": {
+    "train_dtw.txt": "b24002666941015d5fb3e888fd2ead4b1661e20b04995f4886fdad21966ab84c",
+    "test_dtw.txt": "b24002666941015d5fb3e888fd2ead4b1661e20b04995f4886fdad21966ab84c"
+  }
+}

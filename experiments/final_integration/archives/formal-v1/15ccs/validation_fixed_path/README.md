@@ -1,0 +1,1 @@
+Training-derived held-out slots, fixed random paths; no fitted PPO/DTW. Frozen classifier training overlap cannot be excluded. These diagnostics are not an independent policy validation set. Primary factorial decay=.5 remains frozen; do not select methods using the test set.

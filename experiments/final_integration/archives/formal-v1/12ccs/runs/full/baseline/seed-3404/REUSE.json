@@ -1,0 +1,7 @@
+{
+  "source": "/home/zhuangyr/dl-workspace/experiment-results/CClinguist/mef/multiseed/seed-3404/baseline/epoch-5.pt",
+  "sha256": "b6b259fa6b022b13e7510f7758773cb9bb812e9140f1a2753d5646aab68969c1",
+  "archive": "/home/zhuangyr/dl-workspace/projects/CClinguist-final-integration/profile_generator_12ccs/experiments/mef/results/multiseed/seed-3404/test/baseline",
+  "exact_prediction_match": true,
+  "limitation": "Historical raw training data content hashes not recorded."
+}
