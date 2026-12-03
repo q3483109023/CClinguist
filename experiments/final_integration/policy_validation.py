@@ -105,8 +105,6 @@ def main(a):
         mode = "no_mask" if alpha==0 else "mef"
         name = f"alpha-{alpha:g}"
         run = dest/name
-        if run.exists() and not (run/"COMPLETE.json").exists():
-            run.rename(run.with_name(run.name+f".incomplete-{time.time_ns()}"))
         if (run/"COMPLETE.json").exists():
             saved=read(run/"COMPLETE.json")
             assert saved["matrix_sha256"]==sha(shared/"train_dtw.txt")
@@ -116,17 +114,43 @@ def main(a):
             with (run/"thresholds.csv").open(newline="") as f:
                 results.extend(list(csv.DictReader(f)))
             continue
-        run.mkdir()
         args=SimpleNamespace(phase="train",mode=mode,train_data=a.train_data,test_data=a.train_data,
             shared=shared,classifier=a.classifier,out=run/"train",checkpoint=None,seed=3402,
             epochs=5,batch_size=36,k_epochs=10,max_steps=7,max_batches=0,decay=alpha,
             threshold=.7,indices=[0])
-        e.main(args)
         ckpt=run/"train/epoch-5.pt"
+        recovered=False
+        if run.exists():
+            try:
+                payload=torch.load(ckpt,map_location="cpu",weights_only=False)
+                expected={key: str(value) if isinstance(value,Path) else value
+                          for key,value in vars(args).items()}
+                expected.update(classifier_sha256=sha(a.classifier),
+                                dtw_sha256=sha(shared/"train_dtw.txt"))
+                assert payload["mode"]==mode
+                assert all(payload["config"].get(key)==value for key,value in expected.items())
+                assert read(run/"train/config.json")==payload["config"]
+                history=read(run/"train/history.json")
+                assert [row["epoch"] for row in history]==list(range(1,6))
+                assert all(row["n"]==len(envs)*len(fit) for row in history)
+                assert all((run/"train"/f"epoch-{i}.csv").is_file() for i in range(1,6))
+                recovered=True
+                print("[VAL RESUME] Reusing completed training:",ckpt,flush=True)
+            except (OSError,RuntimeError,EOFError,AssertionError,KeyError,ValueError,TypeError) as exc:
+                old=run.with_name(run.name+f".incomplete-{time.time_ns()}")
+                run.rename(old)
+                print("[VAL RESUME] Incomplete training preserved:",old,str(exc),flush=True)
+        if not recovered:
+            run.mkdir()
+            e.main(args)
         payload=torch.load(ckpt,map_location=device,weights_only=False)
         policy=e.make_policy(device)
         policy.load_state_dict(payload["policy"])
-        policy.eval()
+        # Legacy ActorCritic assigns self.train = opts.train (a bool),
+        # shadowing nn.Module.train(). Calling policy.eval() therefore fails.
+        # Use the base method explicitly; the child modules implement train().
+        # Preserve the legacy attribute and original MEF model source hashes.
+        torch.nn.Module.train(policy, False)
         output=[]
         # Test-time threshold sensitivity: the PPO policy was trained at .7;
         # threshold sweep is a fixed-policy diagnostic, not retraining.
