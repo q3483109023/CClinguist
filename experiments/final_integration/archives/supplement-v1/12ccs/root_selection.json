@@ -1,0 +1,24 @@
+{
+  "rule": "common three roots ranked on held-out training first-probe accuracy; lexical tie",
+  "roots": [
+    {
+      "profile": "rtt_120ms_bdw_1000Kbps",
+      "validation_accuracy": 1.0,
+      "test_root_id": 29
+    },
+    {
+      "profile": "rtt_120ms_bdw_400Kbps",
+      "validation_accuracy": 1.0,
+      "test_root_id": 14
+    },
+    {
+      "profile": "rtt_120ms_bdw_600Kbps",
+      "validation_accuracy": 1.0,
+      "test_root_id": 18
+    }
+  ],
+  "test_labels_used_for_selection": false,
+  "training_cache_sha256": "37fa90030821f1e8cfc4f1d009b17cff2920bc905f63fbcfc680d130f62db200",
+  "split_sha256": "82ad1838575ce7dfa9d8595fac37ea704df34adbd8271f790cb46c1a2a77ddb6",
+  "limitations": "E1-style offline adaptation; rank-matched repeated slots, not live connection identity; 9/10 available trials per class."
+}

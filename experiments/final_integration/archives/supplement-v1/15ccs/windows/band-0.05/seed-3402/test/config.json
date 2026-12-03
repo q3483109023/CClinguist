@@ -1,0 +1,32 @@
+{
+  "phase": "test",
+  "mode": "mef",
+  "train_data": "/home/zhuangyr/dl-workspace/datasets/CClinguist/15ccs/data_15ccs/simulation_pk2hk_15CCs",
+  "test_data": "/home/zhuangyr/dl-workspace/datasets/CClinguist/15ccs/data_15ccs/simulation_15CCs",
+  "classifier": "/home/zhuangyr/dl-workspace/projects/CClinguist-mef-15ccs/profile_generator_15ccs/models/checkpoint_9000.pth.tar",
+  "shared": "/home/zhuangyr/dl-workspace/experiment-results/CClinguist/final-integration/15ccs/supplement/windows/band-0.05",
+  "out": "/home/zhuangyr/dl-workspace/experiment-results/CClinguist/final-integration/15ccs/supplement/windows/band-0.05/seed-3402/test",
+  "checkpoint": "/home/zhuangyr/dl-workspace/experiment-results/CClinguist/final-integration/15ccs/supplement/windows/band-0.05/seed-3402/train/epoch-5.pt",
+  "seed": 3402,
+  "epochs": 5,
+  "batch_size": 36,
+  "k_epochs": 10,
+  "max_steps": 7,
+  "max_batches": 0,
+  "decay": 0.5,
+  "threshold": 0.7,
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "classifier_sha256": "d3418bb11319ef53a22a6a55ad52365e47f7072be9417cb6af3992288e414cfc",
+  "dtw_sha256": "74a004b7219f9679ead8b6314d2f4ebf45a9e06617eefb4eea1e5dd9906e9e0c"
+}

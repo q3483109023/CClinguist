@@ -1,0 +1,30 @@
+{
+  "matrices_sha256": "3ed6b5430a675e41efe0ac06976739765490db6da3fb2393d0be416aaf852c1d",
+  "cache_sha256": "a8e02ec85072bbfe8d583848f3a14177a810ef8a7688a24f0a1d71c32a60a3f3",
+  "files": {
+    "test/test-9.csv": "9f3c51a0090f60f2fefcf905107e675803e5ce34340ed897b94e7b5b21fdbdc7",
+    "test/test-3.csv": "303df2e6604ff05c929106503a11fb75af1f027e547425b259c52b18a17a09fa",
+    "test/test-1.csv": "5faf775613780da8ec8e6ae913b43bef1402d6d11226e7701e7488297291fc02",
+    "test/test_metrics.json": "424b999fa0116fe0f2ca990c736348909546dd4c1b25019ac9f5670a3950364e",
+    "test/test-8.csv": "bfc0d5baabe8ef0d2183d0dc5aa4cf3ad732ca1efbee7e179b3336771af0cbd4",
+    "test/test-4.csv": "67120cdfa120488977548ffc0592f8561841e881576ed6827a35fc20ffc02e91",
+    "test/test-6.csv": "7a73e5ea2c32543794dddbc2b2c02c53f16a6f995afd3d6b568c44827863d408",
+    "test/config.json": "616b3c2d7ffd49c35f13fa9ee93472f750336449124449fc9f82f231b749cde3",
+    "test/test-7.csv": "14ec90e5be96a0573d5d58f61ac76ad74bed6f251ad92e6a4333a67f9cfb74d8",
+    "test/test-0.csv": "c8f45a15e73b1688b3e195b3081d7e3fd06dad29339e0cee9c9c6f45da722dd5",
+    "test/test-2.csv": "8b0a7459148a5a75852e9eedc92e08efc5788278b08acbbde756eed90c20d86e",
+    "test/test-5.csv": "d457558b78f9f3465804134837b861435ee5a0b8668cb8678a63471498fe2bda",
+    "train/epoch-3.csv": "21f2967afeb87bde5cb1fd72c50b56cb45fc0ec0c1af3c84e7545a8e2f71c766",
+    "train/epoch-3.pt": "a737e387d22c528af24b9010d4f8b6d5522c5bbf0b99e27f1399a24a36c8ea16",
+    "train/epoch-5.csv": "ff58e752c5e25b2e22f9257271acbc6ce1e95d793ce072429bc3978ccc3e7344",
+    "train/epoch-2.csv": "24321c5bf254c135aaaa6ff07faffbb0cbe5b30d0d03b202f333b542ac00856b",
+    "train/epoch-5.pt": "9a1ebe9e4df69b16a8f9602ddbb931435bad49e166cd9607fd75c943a642e3df",
+    "train/config.json": "bcc8c42976a965fd441cbde747ecc70e5e7998b6d47dd0623d77a47ae2417b07",
+    "train/history.json": "69847486b809a6eec836228f3fef658df6e34d95121337b950ffffa476d49a3e",
+    "train/epoch-2.pt": "fba5fb9a6207d306b1eca6fcc0c09b3fb2cfdac629b93bdc033a6410ac275e9b",
+    "train/epoch-4.pt": "822b180a88acddb6385a080cd39957ffab6a338911f66ca27b442f6e17de896d",
+    "train/epoch-4.csv": "396073d725f6c806d876657c281ba938992b537bb4c6f96177faa5ddb1183ee9",
+    "train/epoch-1.csv": "2af9908be94e9d125aca4711fee3fc22f25886ee6607398d5c4044414c453d87",
+    "train/epoch-1.pt": "1913f1161a02bd2834dd2a7bc058803f99225649b1ad5c9917ae9d8b7cf772d5"
+  }
+}
