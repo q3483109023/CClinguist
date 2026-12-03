@@ -1,0 +1,8 @@
+{
+  "commit": "9759fb0a5033f1836cb050d8b7785e7211e42e96",
+  "python": "3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "gpu": "Tesla PG500-216",
+  "visible": "1"
+}

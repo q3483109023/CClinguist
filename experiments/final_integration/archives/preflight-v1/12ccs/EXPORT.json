@@ -1,0 +1,9 @@
+{
+  "stage": "preflight",
+  "classes": 12,
+  "experiment_commit": "9759fb0a5033f1836cb050d8b7785e7211e42e96",
+  "export_commit": "ef579267446c8950e3d7bdd5c923c35af9c6d30d",
+  "files_included": 158,
+  "files_server_only": 86,
+  "manifest_sha256": "0d2ad2202b2b1e9117b150f9c5f850b598de44ba5612fa0efdf72259d885788f"
+}

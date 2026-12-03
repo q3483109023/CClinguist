@@ -1,0 +1,6 @@
+============================================================================================
+============================================================================================
+[MEF] Evidence fusion unit checks PASS
+[MEF] TEST {"n": 384, "accuracy": 0.6328125, "macro_f1": 0.615053779199026, "mean_steps": 1.2473958333333333, "multi_n": 77, "multi_accuracy": 0.6363636363636364, "wrong_elimination_rate": 0.0, "first_accuracy": 0.5546875, "voting_accuracy": 0.5833333333333334, "index": 0}
+[MEF] FINAL {"n": 384, "accuracy": 0.6328125, "macro_f1": 0.615053779199026, "mean_steps": 1.2473958333333333, "multi_n": 77, "multi_accuracy": 0.6363636363636364, "wrong_elimination_rate": 0.0, "first_accuracy": 0.5546875, "voting_accuracy": 0.5833333333333334, "e1_voting_accuracy": 0.5833333333333334}
+[MEF] ALL PASS
