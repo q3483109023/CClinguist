@@ -44,7 +44,7 @@ def git(*args):
     return subprocess.check_output(["git", "-C", str(REPO), *args], text=True).strip()
 
 
-def stat_signature(path):
+def stat_records(path):
     # Ordered file metadata, NOT a content hash. Original loader uses listdir.
     root = Path(path)
     rows = []
@@ -54,7 +54,11 @@ def stat_signature(path):
             if p.is_file():
                 s = p.stat()
                 rows.append([env, name, s.st_size, s.st_mtime_ns])
-    return hashlib.sha256(json.dumps(rows).encode()).hexdigest()
+    return rows
+
+
+def stat_signature(path):
+    return hashlib.sha256(json.dumps(stat_records(path)).encode()).hexdigest()
 
 
 def setup(a):
@@ -177,6 +181,12 @@ def prepare(a):
     files = {str(p.relative_to(a.root)): sha(p) for mode in ("full", "cband")
              for p in (a.root / f"dtw-{mode}").iterdir() if p.is_file()}
     dump(a.root / "dtw_timings.json", results)
+    dump(a.root / "dataset_manifest.json", {"type": "ordered file metadata, not raw-content hashes",
+        "columns": ["env", "filename", "bytes", "mtime_ns"],
+        "train_path": str(a.train_data), "test_path": str(a.test_data),
+        "train_files": stat_records(a.train_data), "test_files": stat_records(a.test_data)})
+    for name in ("dtw_timings.json", "dataset_manifest.json"):
+        files[name] = sha(a.root / name)
     dump(marker, {"fingerprints": current, "files": files, "historical_matrix_match": match,
                   "repeats": a.repeats, "commit": git("rev-parse", "HEAD")})
     print("[PREPARE] historical matrix match:", match, flush=True)
@@ -273,6 +283,8 @@ def worker(a):
     # No changes to original policy, model, optimizer or reward.
     import torch
     e = engine()
+    meta = read(a.root / "cache/COMPLETE.json")
+    assert meta["torch"] == str(torch.__version__) and meta["cuda"] == torch.version.cuda, "Cache runtime differs"
     e.load_observations = cached_observations(a)
     args = SimpleNamespace(
         phase=a.phase, mode=a.mode, train_data=a.train_data,
@@ -343,6 +355,7 @@ def reuse(a, mode, seed, run):
     for key, val in expected.items():
         assert old["config"].get(key) == val, f"Historical config mismatch: {key}"
     assert old["config"]["indices"] == a.indices
+    assert len(read(ckpt.parent / "history.json")) == 5, "Historical training history incomplete"
     launch(a, "test", "full", mode, seed, run / "test", ckpt)
     for idx in a.indices:
         name = f"test-{idx}.csv"
